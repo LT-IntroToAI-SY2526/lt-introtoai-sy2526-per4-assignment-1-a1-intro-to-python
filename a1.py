@@ -30,75 +30,68 @@ I have some experience with Java. Can you create 5-7 practice problems that cove
 # =============================================================================
 
 """
-PROBLEM 1: [Sum of numbers]
+PROBLEM 1: Sum of numbers
 Task: Write a program that asks the user for a number n and then calculates the sum of all numbers from 1 to n.
-
-Hints:
-
-Use a for loop to iterate from 1 to n.
-
-Keep a variable to store the running total and add each number to it.
-
 """
 
 n = int(input("Enter a number"))
 t = sum(range(1,n+1))
 print(f"The sum of numbers form 1 to {n} is {t}")
 """"
-Problem 2: Find Even Numbers in a List
+Problem 2: Find Even and Odd numbers
 
-Task: Given a list of numbers, create a new list that contains only the even numbers.
+Task: Write a program that akss the user for a number n and then identifies whether it is even or odd
 
-Example:
-Input: [1, 2, 3, 4, 5, 6]
-Output: [2, 4, 6]
-
-Hints:
-
-Use a for loop to go through each number in the list.
-
-Use an if statement to check if the number is even (num % 2 == 0).
-
-Append even numbers to a new list.
+"""
+n = (int("Enter a number"))
+if (n % 2 == 0):
+    print("Even") 
+else: 
+    print("Odd")
 """"
 
-
-""""
-
-Problem 3: FizzBuzz (Classic)
+Problem 3: FizzBuzz
 
 Task: Write a program that prints numbers from 1 to 20. For multiples of 3, print "Fizz" instead of the number, for multiples of 5, print "Buzz", and for numbers which are multiples of both 3 and 5, print "FizzBuzz".
 
-Hints:
 
-Use a for loop from 1 to 20.
+"""
+for i in range (1, 21):
+    if i % 3 == 0 and i % 5 == 0:
+        print("Fizzbuzz")
+    if i % 3:
+        print("fizz")
+    if i % 5:
+        print("buzz")
+    else:
+        print(i)
 
-Use if-elif-else statements to check divisibility by 3 and 5.
-
-Remember to check for multiples of both 3 and 5 first.
+"""
 
 Problem 4: Maximum Number in a List
 
-Task: Write a program that finds the maximum number in a list without using the built-in max() function.
+Task: Write a program that finds the maximum number in a list
 
-Hints:
+"""
+num = [1,24,45,76,33,3]
+largest_value = max(num)
+print(num)
 
-Assume the first element is the largest initially.
+"""
 
-Iterate through the list, and if you find a number larger than the current max, update it.
+
 
 Problem 5: Count Vowels in a String
 
-Task: Write a program that counts how many vowels (a, e, i, o, u) are in a given string.
+Task: Write a program that counts how many vowels (a, e, i, o, u) are in a given string from the user.
 
-Hints:
-
-Loop through each character in the string.
-
-Check if the character is in a string or list of vowels.
-
-Keep a counter to track the number of vowels.
 """
+user = input("Enter a word")
+i = 0
+c = 0
+vowels = ["a","e","i","o","u"]
+while i < len(vowels):
+    
 
 
 
@@ -126,8 +119,13 @@ print(f"is_even(4): {is_even(4)}")  # Should print True
 print(f"is_even(7): {is_even(7)}")  # Should print False
 """
 
-print("Testing Problem 1:")
-# Add your tests here
+print(" Write a program that asks the user for a number n and then calculates the sum of all numbers")
+
+"""
+n = int(input("Enter a number"))
+t = sum(range(1,n+1))
+print(f"The sum of numbers form 1 to {n} is {t}")
+"""
 
 print("\nTesting Problem 2:")
 # Add your tests here
